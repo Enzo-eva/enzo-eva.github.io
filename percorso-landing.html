@@ -70,6 +70,9 @@
     background:var(--fumetto);color:var(--antracite-scuro);text-decoration:none;font-weight:500;font-size:15.5px;letter-spacing:.01em;border:none;cursor:pointer;transition:background .2s}
   .btn::before{content:"";width:16px;height:1.5px;background:var(--antracite);display:block;flex:none}
   .btn:active,.btn:hover{background:#c3eaf7}
+  .btn.wa{background:#fff;color:var(--antracite-scuro);border:1.5px solid #25D366}
+  .btn.wa::before{background:#25D366}
+  .btn.wa:active,.btn.wa:hover{background:#effbf3}
   .nota{margin-top:12px;font-size:13px;text-align:center;color:var(--testo-soft)}
 
   /* riconosci: schede da toccare */
@@ -101,6 +104,14 @@
   .firma svg{width:90px;height:auto;flex:none}
   .firma span{font-family:'Larke Neue','Jost',sans-serif;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--antracite)}
 
+  .emozione{text-align:left}
+  .emozione h2{margin-bottom:22px}
+  .emozione p{font-size:17px;line-height:1.75;color:rgba(255,255,255,.82)}
+  .emozione p + p{margin-top:16px}
+  .emozione .chiusa{margin-top:24px;font-family:'Larke Neue','Jost',sans-serif;font-weight:300;font-size:22px;line-height:1.35;color:#7fd8f2}
+  .passi{display:flex;flex-direction:column;gap:10px;margin-top:24px}
+  .passo{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.07);border-radius:18px;padding:14px 18px;color:#fff;font-size:15.5px}
+  .passo .n{font-family:'Larke Neue','Jost',sans-serif;font-weight:200;font-size:24px;color:#7fd8f2;width:22px;flex:none}
   footer{padding:34px 0 120px;text-align:center;font-family:'Larke Neue','Jost',sans-serif;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#9a9a98}
 
   /* barra fissa in basso, solo dopo l'apertura */
@@ -137,14 +148,25 @@
   <!-- MESSAGGIO -->
   <section>
     <div class="blocco">
-      <div class="etichetta">20 anni dentro — Percorso</div>
+      <div class="etichetta">Percorso</div>
       <h1>Il tuo percorso formativo ha un valore.<br><b>Il tuo lavoro ha un valore.</b></h1>
       <p class="sotto">Se vuoi tecniche nuove, ne ho tantissime. Ma il mio obiettivo più grande è lavorare accanto a te, in cabina, per costruire il tuo progetto.</p>
       <div class="pulsanti">
-        <a href="percorso-quiz.html" class="btn">Scopri da dove ripartire</a>
-        <a href="https://wa.me/393460356595" class="btn" target="_blank" rel="noopener">Scrivimi su WhatsApp</a>
+        <a href="percorso-quiz.html" class="btn">Fai il test, 2 minuti</a>
+        <a href="https://wa.me/393460356595" class="btn wa" target="_blank" rel="noopener">Scrivimi su WhatsApp</a>
       </div>
-      <div class="nota">Il test dura 2 minuti, 8 domande. Poi ti richiamo io.</div>
+      <div class="nota">8 domande. Poi ti richiamo io.</div>
+    </div>
+  </section>
+
+  <!-- PER LEI -->
+  <section>
+    <div class="blocco scuro emozione">
+      <h2>Hai imparato a resistere. <b>Non a fiorire.</b></h2>
+      <p>Sei diventata forte perché dovevi.<br>Hai sostenuto tutti: le clienti, la famiglia, chi lavora con te.<br>Sempre presente, sempre in allerta, sempre per gli altri.</p>
+      <p>Ma resistere non è vivere.<br>Vivere è concederti di crescere, di cambiare, di provare gioia in quello che sei.</p>
+      <p>Ogni giorno ti prendi cura della bellezza degli altri.</p>
+      <div class="chiusa">È arrivato il momento di prenderti cura della tua.</div>
     </div>
   </section>
 
@@ -155,7 +177,7 @@
       <h2>Il problema non è mai stato il tuo <b>talento</b>.</h2>
       <p>Tocca le frasi in cui ti ritrovi.</p>
       <div class="domande" id="domande">
-        <div class="domanda"><div class="q">Le tue mani sanno cose che nessun corso insegna. Ma il guadagno non lo racconta. <span class="segno">+</span></div><div class="r">Il valore che hai non arriva alla cliente, e quindi non arriva nemmeno al tuo listino.</div></div>
+        <div class="domanda"><div class="q">Le tue mani sanno fare cose preziose. Ma il guadagno non lo racconta. <span class="segno">+</span></div><div class="r">Il valore che hai non arriva alla cliente, e quindi non arriva nemmeno al tuo listino.</div></div>
         <div class="domanda"><div class="q">Hai perfezionato un trattamento per mesi. Poi lo hai scontato per riempire l'agenda. <span class="segno">+</span></div><div class="r">Lo sconto dice alla cliente che quel tempo vale meno. E lei se lo ricorda.</div></div>
         <div class="domanda"><div class="q">Un'operatrice brava se n'è andata, e con lei tutto quello che sapeva fare. <span class="segno">+</span></div><div class="r">Nessuno le aveva chiesto di insegnarlo. Un metodo resta, anche quando le persone cambiano.</div></div>
         <div class="domanda"><div class="q">Compri un prodotto o una macchina nuova, ma la cliente non vede la differenza. <span class="segno">+</span></div><div class="r">Senza un risultato chiaro, ogni acquisto diventa una spesa e non un investimento.</div></div>
@@ -192,7 +214,7 @@
     <div class="blocco">
       <div class="etichetta">Chi sono</div>
       <h2>Vent'anni dentro l'estetica professionale. Oggi, ogni giorno, in cabina.</h2>
-      <p>Ho progettato Skinem nel 2019, quando il mercato era già saturo, perché mancava una cosa: un metodo vero da portare in cabina.</p>
+      <p>Ho fondato Skinem nel 2019, quando il mercato era già saturo, perché mancava una cosa: un metodo vero da portare in cabina.</p>
       <p>Oggi ho due centri miei e formo estetiste ogni giorno. Vedo da vicino quello che vivi tu.</p>
       <div class="firma">
         <svg viewBox="0 0 620 56" aria-hidden="true"><polyline fill="none" stroke="#00B3E6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" points="0,28 250,28 268,28 280,10 292,46 306,2 320,54 332,28 350,28 362,20 372,28 620,28"/></svg>
@@ -205,20 +227,25 @@
   <section>
     <div class="blocco scuro">
       <div class="etichetta">Parliamone</div>
-      <h2>Il talento ce l'hai già. <b>Facciamolo valere.</b></h2>
-      <p>Non ti aiuto a fare sconti. Ti aiuto a tornare orgogliosa di quello che sai fare. Fai il test e capiamo insieme da dove ripartire.</p>
+      <h2>Il talento ce l'hai già. <b>Costruiamo insieme il tuo progetto.</b></h2>
+      <p>Ecco come iniziamo.</p>
+      <div class="passi">
+        <div class="passo"><span class="n">1</span>Fai il test: 2 minuti, 8 domande</div>
+        <div class="passo"><span class="n">2</span>Ti chiamo io, personalmente</div>
+        <div class="passo"><span class="n">3</span>Vengo nel tuo centro</div>
+      </div>
       <div class="pulsanti">
-        <a href="percorso-quiz.html" class="btn">Scopri da dove ripartire</a>
-        <a href="https://wa.me/393460356595" class="btn" target="_blank" rel="noopener">Scrivimi su WhatsApp</a>
+        <a href="percorso-quiz.html" class="btn">Fai il test, 2 minuti</a>
+        <a href="https://wa.me/393460356595" class="btn wa" target="_blank" rel="noopener">Scrivimi su WhatsApp</a>
       </div>
     </div>
   </section>
 
 </main>
 
-<footer>Enzo Evandri — 20 anni dentro · @enzo_evandri</footer>
+<footer>Enzo Evandri · @enzo_evandri</footer>
 
-<div class="barra" id="barra"><a href="https://wa.me/393460356595" class="btn" target="_blank" rel="noopener">Scrivimi su WhatsApp</a></div>
+<div class="barra" id="barra"><a href="https://wa.me/393460356595" class="btn wa" target="_blank" rel="noopener">Scrivimi su WhatsApp</a></div>
 
 <script>
   // schede "ti riconosci?"
