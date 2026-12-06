@@ -101,6 +101,7 @@
 
   /* chi sono */
   .ritratto{display:block;width:100%;height:340px;object-fit:cover;object-position:50% 38%;border-radius:22px;margin-bottom:26px;background:#eee}
+  section.primo{padding-top:22px}
   .firma{display:flex;align-items:center;gap:14px;margin-top:22px;padding-top:20px;border-top:1px solid #ececea}
   .firma svg{width:90px;height:auto;flex:none}
   .firma span{font-family:'Larke Neue','Jost',sans-serif;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--antracite)}
@@ -130,21 +131,23 @@
 </head>
 <body>
 
-<!-- APERTURA -->
-<header class="apertura">
-  <div class="macchia m1"></div><div class="macchia m2"></div><div class="macchia m3"></div>
-  <div class="tavola">
-    <svg viewBox="0 0 620 56" aria-hidden="true">
-      <polyline fill="none" stroke="#00B3E6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"
-        points="0,28 250,28 268,28 280,10 292,46 306,2 320,54 332,28 350,28 362,20 372,28 620,28"/>
-    </svg>
-    <div class="nome titolo-spaziato">Enzo Evandri</div>
-  </div>
-  <div class="ombra"></div>
-  <a href="#inizio" class="freccia" aria-label="Scorri">&#8595;</a>
-</header>
-
 <main class="wrap" id="inizio">
+
+  <!-- CHI SONO -->
+  <section class="primo">
+    <div class="blocco">
+      <img class="ritratto" src="enzo-ritratto.jpg" alt="Enzo Evandri" width="900" height="900">
+      <div class="etichetta">Chi sono</div>
+      <h2>Vent'anni dentro l'estetica professionale. Oggi, ogni giorno, in cabina.</h2>
+      <p>Ho fondato Skinem nel 2019, quando il mercato era già saturo, perché mancava una cosa: un metodo vero da portare in cabina.</p>
+      <p>Ogni giorno sono in cabina con le tue colleghe, a studiare cosa chiede oggi il mercato e cosa funziona davvero. Vedo da vicino quello che vivi tu.</p>
+      <div class="firma">
+        <svg viewBox="0 0 620 56" aria-hidden="true"><polyline fill="none" stroke="#00B3E6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" points="0,28 250,28 268,28 280,10 292,46 306,2 320,54 332,28 350,28 362,20 372,28 620,28"/></svg>
+        <span>Enzo Evandri</span>
+      </div>
+    </div>
+  </section>
+
 
   <!-- MESSAGGIO -->
   <section>
@@ -210,21 +213,6 @@
     </div>
   </section>
 
-  <!-- CHI SONO -->
-  <section>
-    <div class="blocco">
-      <img class="ritratto" src="enzo-ritratto.jpg" alt="Enzo Evandri" loading="lazy" width="900" height="900">
-      <div class="etichetta">Chi sono</div>
-      <h2>Vent'anni dentro l'estetica professionale. Oggi, ogni giorno, in cabina.</h2>
-      <p>Ho fondato Skinem nel 2019, quando il mercato era già saturo, perché mancava una cosa: un metodo vero da portare in cabina.</p>
-      <p>Ogni giorno sono in cabina con le tue colleghe, a studiare cosa chiede oggi il mercato e cosa funziona davvero. Vedo da vicino quello che vivi tu.</p>
-      <div class="firma">
-        <svg viewBox="0 0 620 56" aria-hidden="true"><polyline fill="none" stroke="#00B3E6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" points="0,28 250,28 268,28 280,10 292,46 306,2 320,54 332,28 350,28 362,20 372,28 620,28"/></svg>
-        <span>Enzo Evandri</span>
-      </div>
-    </div>
-  </section>
-
   <!-- FINALE -->
   <section>
     <div class="blocco scuro">
@@ -263,8 +251,8 @@
   }));
   // barra in basso dopo l'apertura
   const barra = document.getElementById('barra');
-  const ap = document.querySelector('.apertura');
-  new IntersectionObserver(e => barra.classList.toggle('vis', !e[0].isIntersecting), {threshold:0.15}).observe(ap);
+  const primo = document.querySelector('section.primo');
+  new IntersectionObserver(e => barra.classList.toggle('vis', !e[0].isIntersecting), {threshold:0.2}).observe(primo);
 </script>
 </body>
 </html>
