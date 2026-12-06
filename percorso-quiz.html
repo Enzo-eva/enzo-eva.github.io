@@ -3,340 +3,118 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>20 Anni Dentro — Percorso | Scopri se il tuo centro è pronto</title>
-<meta name="description" content="8 domande per capire come far crescere il tuo centro estetico. Il Percorso di Enzo Evandri.">
-
-<!--
-  =====================================================
-  COME PERSONALIZZARE
-  =====================================================
-  - Le 7 domande sono nell'array QUESTIONS in fondo al file (nel tag <script>)
-  - Il link Instagram e' gia' impostato su instagram.com/enzo_evandri
-  - AGGIUNGI WHATSAPP: cerca "AGGIUNGI WHATSAPP QUI" nello script.
-    Quando hai il numero, decommenta la riga wa.me e commenta
-    (o cancella) quella di Instagram per usare WhatsApp come
-    canale principale di invio.
-  =====================================================
--->
-
+<title>Il test del Percorso | Enzo Evandri</title>
+<meta name="description" content="8 domande, 2 minuti, per capire da dove partire con il tuo centro estetico. Il Percorso di Enzo Evandri.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --stone:#FFFFFF;
-    --stone-2:#E8F8FC;
-    --grey-light:#EDEDEC;
-    --ink:#2D2A26;
-    --ink-soft:#6B6864;
-    --mauve:#00B3E6;
-    --mauve-dim:#0095C2;
-    --line: rgba(45,42,38,0.13);
-  }
-  *{box-sizing:border-box; margin:0; padding:0;}
-  body{
-    background:var(--stone);
-    color:var(--ink);
-    font-family:'Inter', sans-serif;
-    -webkit-font-smoothing:antialiased;
-    min-height:100vh;
-    display:flex;
-    justify-content:center;
-    padding:48px 20px;
-  }
-  .page{
-    width:100%;
-    max-width:560px;
-  }
-
-  /* PROGRESS */
-  .progress-wrap{
-    display:flex;
-    align-items:center;
-    gap:14px;
-    margin-bottom:44px;
-  }
-  .progress-track{
-    flex:1;
-    height:3px;
-    background:var(--line);
-    border-radius:2px;
-    overflow:hidden;
-  }
-  .progress-fill{
-    height:100%;
-    background:var(--mauve);
-    width:0%;
-    transition:width .35s ease;
-  }
-  .progress-label{
-    font-size:12.5px;
-    color:var(--ink-soft);
-    white-space:nowrap;
-    font-weight:500;
-  }
-
-  .eyebrow{
-    font-size:12px;
-    letter-spacing:0.14em;
-    text-transform:uppercase;
-    color:var(--mauve-dim);
-    font-weight:600;
-    margin-bottom:16px;
-  }
-
-  h1{
-    font-family:'Fraunces', serif;
-    font-weight:500;
-    font-size:clamp(26px, 5vw, 34px);
-    line-height:1.2;
-    margin-bottom:14px;
-  }
-
-  .intro-sub{
-    font-size:16px;
-    line-height:1.65;
-    color:var(--ink-soft);
-    margin-bottom:34px;
-  }
-
-  /* QUESTION CARD */
-  .q-title{
-    font-family:'Fraunces', serif;
-    font-weight:500;
-    font-size:clamp(22px, 4.4vw, 27px);
-    line-height:1.3;
-    margin-bottom:28px;
-  }
-
-  .options{
-    display:flex;
-    flex-direction:column;
-    gap:12px;
-  }
-
-  .option-btn{
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    width:100%;
-    text-align:left;
-    padding:18px 20px;
-    background:var(--stone);
-    border:1px solid var(--line);
-    border-radius:2px;
-    font-size:15.5px;
-    color:var(--ink);
-    cursor:pointer;
-    transition:all .15s ease;
-    font-family:inherit;
-  }
-  .option-btn:hover{
-    border-color:var(--mauve);
-    background:var(--stone-2);
-  }
-  .option-btn.selected{
-    border-color:var(--mauve);
-    background:var(--stone-2);
-    color:var(--mauve-dim);
-    font-weight:600;
-  }
-  .option-btn .chk{
-    width:18px;
-    height:18px;
-    border-radius:50%;
-    border:1.5px solid var(--line);
-    flex-shrink:0;
-    margin-left:14px;
-    position:relative;
-  }
-  .option-btn.selected .chk{
-    border-color:var(--mauve);
-  }
-  .option-btn.selected .chk::after{
-    content:"";
-    position:absolute;
-    inset:3px;
-    border-radius:50%;
-    background:var(--mauve);
-  }
-
-  .nav-row{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    margin-top:36px;
-  }
-  .btn-next{
-    padding:14px 30px;
-    background:var(--ink);
-    color:var(--stone);
-    border:none;
-    border-radius:2px;
-    font-size:14.5px;
-    font-weight:600;
-    letter-spacing:0.02em;
-    cursor:pointer;
-    font-family:inherit;
-    opacity:0.35;
-    pointer-events:none;
-    transition:opacity .2s ease;
-  }
-  .btn-next.active{
-    opacity:1;
-    pointer-events:auto;
-  }
-  .btn-next:hover.active{ background:var(--mauve-dim); }
-  .btn-back{
-    background:none;
-    border:none;
-    color:var(--ink-soft);
-    font-size:14px;
-    cursor:pointer;
-    font-family:inherit;
-  }
-  .btn-back:hover{ color:var(--ink); }
-
-  /* FORM STEP */
-  .field{
-    margin-bottom:18px;
-  }
-  .field label{
-    display:block;
-    font-size:13px;
-    font-weight:600;
-    color:var(--ink);
-    margin-bottom:8px;
-  }
-  .field input{
-    width:100%;
-    padding:14px 16px;
-    border:1px solid var(--line);
-    border-radius:2px;
-    font-size:15px;
-    font-family:inherit;
-    color:var(--ink);
-    background:var(--stone);
-  }
-  .field input:focus{
-    outline:none;
-    border-color:var(--mauve);
-  }
-
-  .btn-submit{
-    width:100%;
-    padding:17px;
-    background:var(--ink);
-    color:var(--stone);
-    border:none;
-    border-radius:2px;
-    font-size:15px;
-    font-weight:600;
-    letter-spacing:0.02em;
-    cursor:pointer;
-    font-family:inherit;
-    margin-top:12px;
-    opacity:0.35;
-    pointer-events:none;
-    transition:opacity .2s ease;
-  }
-  .btn-submit.active{
-    opacity:1;
-    pointer-events:auto;
-  }
-  .btn-submit:hover.active{ background:var(--mauve-dim); }
-
-  .form-note{
-    font-size:12.5px;
-    color:var(--ink-soft);
-    margin-top:14px;
-    line-height:1.5;
-  }
-
-  /* CONFIRM STEP */
-  .confirm{
-    text-align:left;
-  }
-  .confirm .icon{
-    width:52px;
-    height:52px;
-    border-radius:50%;
-    background:var(--stone-2);
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    margin-bottom:22px;
-  }
-  .confirm .icon svg{ width:24px; height:24px; color:var(--mauve-dim); }
-
-  .step{ display:none; }
-  .step.active{ display:block; }
-
-  @media (max-width:480px){
-    body{ padding:32px 18px; }
-  }
+  @font-face{font-family:"Larke Neue";src:url(font/larke-100.woff2) format("woff2");font-weight:100 300;font-display:swap}
+  @font-face{font-family:"Larke Neue";src:url(font/larke-400.woff2) format("woff2");font-weight:400 500;font-display:swap}
+  :root{--perla:#F1F1F0;--bianco:#fff;--antracite:#575756;--antracite-scuro:#3F3F3E;--celeste:#00B3E6;--fumetto:#D6F1FA;--testo:#3A3A39;--testo-soft:#6E6E6C;--raggio:28px}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--perla);color:var(--testo);font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;min-height:100vh;padding:22px 18px 40px}
+  .page{max-width:560px;margin:0 auto}
+  .testa{display:flex;align-items:center;justify-content:center;gap:12px;margin:6px 0 20px;text-decoration:none}
+  .testa svg{width:64px;height:auto}
+  .testa span{font-family:'Larke Neue','Jost',sans-serif;font-weight:300;font-size:11px;letter-spacing:.4em;text-transform:uppercase;color:var(--antracite)}
+  .scheda{background:var(--bianco);border-radius:var(--raggio);padding:32px 24px}
+  .etichetta{font-family:'Larke Neue','Jost',sans-serif;font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--celeste);margin-bottom:16px}
+  h1{font-family:'Larke Neue','Jost',sans-serif;font-weight:300;font-size:clamp(28px,7.4vw,36px);line-height:1.2;margin-bottom:14px}
+  h1 b{font-weight:400;color:var(--celeste)}
+  .intro-sub{font-size:16px;line-height:1.65;color:var(--testo-soft);margin-bottom:26px}
+  /* avanzamento */
+  .progress-wrap{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+  .progress-track{flex:1;height:3px;background:#e6e6e4;border-radius:2px;overflow:hidden}
+  .progress-fill{height:100%;background:var(--celeste);width:0%;transition:width .35s ease}
+  .progress-label{font-family:'Larke Neue','Jost',sans-serif;font-size:12px;letter-spacing:.2em;color:var(--testo-soft)}
+  .q-title{font-family:'Larke Neue','Jost',sans-serif;font-weight:300;font-size:clamp(22px,6vw,27px);line-height:1.3;margin-bottom:22px;color:var(--testo)}
+  /* risposte */
+  .options{display:flex;flex-direction:column;gap:10px}
+  .option-btn{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;text-align:left;padding:17px 20px;background:var(--perla);
+    border:1.5px solid transparent;border-radius:20px;font-size:15.5px;line-height:1.4;color:var(--testo);cursor:pointer;font-family:inherit;transition:border-color .15s,background .15s}
+  .option-btn:hover{border-color:var(--fumetto)}
+  .option-btn.selected{background:#fff;border-color:var(--celeste);font-weight:500}
+  .option-btn .chk{width:18px;height:18px;border-radius:50%;border:1.5px solid #cfcfcd;flex-shrink:0;position:relative}
+  .option-btn.selected .chk{border-color:var(--celeste)}
+  .option-btn.selected .chk::after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--celeste)}
+  /* pulsanti: pillola con trattino */
+  .pill{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;padding:17px 22px;border-radius:999px;border:none;
+    background:var(--fumetto);color:var(--antracite-scuro);font-family:inherit;font-weight:500;font-size:15.5px;cursor:pointer;text-decoration:none;transition:opacity .2s,background .2s}
+  .pill::before{content:"";width:16px;height:1.5px;background:var(--antracite);display:block;flex:none}
+  .pill:hover{background:#c3eaf7}
+  .btn-next,.btn-submit{opacity:.4;pointer-events:none}
+  .btn-next.active,.btn-submit.active{opacity:1;pointer-events:auto}
+  .nav-row{display:flex;flex-direction:column;gap:12px;margin-top:28px}
+  .btn-back{background:none;border:none;color:var(--testo-soft);font-size:14px;cursor:pointer;font-family:inherit;padding:6px}
+  .pill.wa{background:#fff;border:1.5px solid #25D366;color:var(--antracite-scuro)}
+  .pill.wa::before{background:#25D366}
+  .pill.wa:hover{background:#effbf3}
+  /* dati */
+  .field{margin-bottom:14px}
+  .field label{display:block;font-size:13px;font-weight:500;color:var(--testo);margin-bottom:7px}
+  .field input{width:100%;padding:15px 18px;border:1.5px solid transparent;border-radius:18px;font-size:16px;font-family:inherit;color:var(--testo);background:var(--perla)}
+  .field input:focus{outline:none;border-color:var(--celeste);background:#fff}
+  .btn-submit{margin-top:14px}
+  .form-note{font-size:12.5px;color:var(--testo-soft);margin-top:14px;line-height:1.5;text-align:center}
+  .icon{width:52px;height:52px;border-radius:50%;background:var(--fumetto);display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+  .icon svg{width:24px;height:24px;color:var(--antracite)}
+  .step{display:none}
+  .step.active{display:block}
+  @media (min-width:760px){.scheda{padding:44px 44px}}
 </style>
 </head>
 <body>
-
 <div class="page">
+  <a class="testa" href="percorso-landing.html">
+    <svg viewBox="0 0 620 56" aria-hidden="true"><polyline fill="none" stroke="#00B3E6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" points="0,28 250,28 268,28 280,10 292,46 306,2 320,54 332,28 350,28 362,20 372,28 620,28"/></svg>
+    <span>Enzo Evandri</span>
+  </a>
+  <div class="scheda">
 
   <!-- INTRO -->
   <div class="step active" id="step-intro">
-    <div class="eyebrow">20 Anni Dentro — Percorso</div>
-    <h1>Scopri se il tuo centro è pronto per il Percorso.</h1>
-    <p class="intro-sub">8 domande veloci, meno di 2 minuti. Alla fine mi lasci un contatto e ti richiamo io personalmente.</p>
-    <button class="btn-next active" onclick="goToQuestion(0)" style="opacity:1; pointer-events:auto;">Inizia →</button>
+    <div class="etichetta">Il test del Percorso</div>
+    <h1>Capiamo insieme <b>da dove partire.</b></h1>
+    <p class="intro-sub">8 domande, meno di 2 minuti. Alla fine mi lasci un contatto e ti richiamo io, personalmente.</p>
+    <button class="pill" onclick="goToQuestion(0)">Inizia il test</button>
   </div>
 
-  <!-- QUESTIONS (generate dynamically) -->
+  <!-- DOMANDE -->
   <div class="step" id="step-question">
     <div class="progress-wrap">
       <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
-      <div class="progress-label" id="progressLabel">1 / 7</div>
+      <div class="progress-label" id="progressLabel">1 / 8</div>
     </div>
     <div class="q-title" id="qTitle"></div>
     <div class="options" id="qOptions"></div>
     <div class="nav-row">
-      <button class="btn-back" id="backBtn" onclick="goBack()">← Indietro</button>
-      <button class="btn-next" id="nextBtn" onclick="goNext()">Avanti →</button>
+      <button class="pill btn-next" id="nextBtn" onclick="goNext()">Avanti</button>
+      <button class="btn-back" id="backBtn" onclick="goBack()">Indietro</button>
     </div>
   </div>
 
-  <!-- CONTACT FORM -->
+  <!-- DATI -->
   <div class="step" id="step-contact">
-    <div class="eyebrow">Ultimo passo</div>
-    <h1 style="font-size:26px;">Dove ti richiamo?</h1>
-    <p class="intro-sub" style="margin-bottom:28px;">Lascia i tuoi dati: ti scrivo io personalmente, di solito entro 24 ore.</p>
-    <div class="field">
-      <label for="fName">Nome e cognome</label>
-      <input type="text" id="fName" placeholder="Il tuo nome" oninput="checkForm()">
-    </div>
-    <div class="field">
-      <label for="fPhone">Numero di telefono</label>
-      <input type="tel" id="fPhone" placeholder="Es. 333 1234567" oninput="checkForm()">
-    </div>
-    <div class="field">
-      <label for="fCentro">Nome del centro (facoltativo)</label>
-      <input type="text" id="fCentro" placeholder="Nome del tuo centro estetico">
-    </div>
-    <button class="btn-submit" id="submitBtn" onclick="submitQuiz()">Invia e fatti richiamare</button>
-    <p class="form-note">Cliccando "Invia", le tue risposte vengono copiate automaticamente e si apre Instagram: incollale nel messaggio e inviamelo — ti rispondo io.</p>
+    <div class="etichetta">Ultimo passo</div>
+    <h1>Dove ti <b>richiamo?</b></h1>
+    <p class="intro-sub">Lascia i tuoi dati: ti scrivo io, di solito entro 24 ore.</p>
+    <div class="field"><label for="fName">Nome e cognome</label><input type="text" id="fName" placeholder="Il tuo nome" oninput="checkForm()"></div>
+    <div class="field"><label for="fPhone">Numero di telefono</label><input type="tel" id="fPhone" placeholder="Es. 333 1234567" oninput="checkForm()"></div>
+    <div class="field"><label for="fCentro">Nome del centro (facoltativo)</label><input type="text" id="fCentro" placeholder="Il tuo centro estetico"></div>
+    <button class="pill btn-submit" id="submitBtn" onclick="submitQuiz()">Invia le risposte</button>
+    <p class="form-note">Si apre WhatsApp con le tue risposte già scritte: ti basta premere invio.</p>
   </div>
 
-  <!-- CONFIRM -->
+  <!-- CONFERMA -->
   <div class="step" id="step-confirm">
-    <div class="confirm">
-      <div class="icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
-      </div>
-      <h1>Un ultimo passo.</h1>
-      <p class="intro-sub">Tocca il bottone qui sotto: si apre WhatsApp con il messaggio già scritto per me. Ti basta premere invio.</p>
-      <a id="waLink" href="#" target="_blank" rel="noopener" class="btn-next active" style="display:block; text-decoration:none; text-align:center; background:#25D366; border-color:#25D366; color:#fff;">Apri WhatsApp e invia →</a>
-    </div>
+    <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></div>
+    <h1>Un ultimo <b>passo.</b></h1>
+    <p class="intro-sub">Tocca il pulsante qui sotto: si apre WhatsApp con il messaggio già scritto per me. Ti basta premere invio.</p>
+    <a id="waLink" href="#" target="_blank" rel="noopener" class="pill wa">Apri WhatsApp e invia</a>
   </div>
 
+  </div>
 </div>
 
 <script>
@@ -422,7 +200,7 @@
     const nextBtn = document.getElementById('nextBtn');
     if(answers[currentQ]){
       nextBtn.classList.add('active');
-      nextBtn.textContent = currentQ === QUESTIONS.length - 1 ? 'Ultimo passo →' : 'Avanti →';
+      nextBtn.textContent = currentQ === QUESTIONS.length - 1 ? 'Ultimo passo' : 'Avanti';
     } else {
       nextBtn.classList.remove('active');
     }
@@ -461,7 +239,7 @@
     const centro = document.getElementById('fCentro').value.trim();
     if(!name || !phone) return;
 
-    let summary = "Ciao Enzo, ho fatto il test del Percorso (20 Anni Dentro). Ecco le mie risposte:\n\n";
+    let summary = "Ciao Enzo, ho fatto il test del Percorso. Ecco le mie risposte:\n\n";
     QUESTIONS.forEach((q, i) => {
       summary += (i+1) + ". " + q.title + "\n→ " + (answers[i] || "-") + "\n\n";
     });
