@@ -72,16 +72,9 @@
   </a>
   <div class="scheda">
 
-  <!-- INTRO -->
-  <div class="step active" id="step-intro">
-    <div class="etichetta">Il test del Percorso</div>
-    <h1>Capiamo insieme <b>da dove partire.</b></h1>
-    <p class="intro-sub">8 domande, meno di 2 minuti. Alla fine mi lasci un contatto e ti richiamo io, personalmente.</p>
-    <button class="pill" onclick="goToQuestion(0)">Inizia il test</button>
-  </div>
-
   <!-- DOMANDE -->
-  <div class="step" id="step-question">
+  <div class="step active" id="step-question">
+    <div class="etichetta">Il test del Percorso · 2 minuti</div>
     <div class="progress-wrap">
       <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
       <div class="progress-label" id="progressLabel">1 / 8</div>
@@ -252,6 +245,7 @@
 
     showStep('step-confirm');
   }
+  goToQuestion(0);
 </script>
 
 </body>
