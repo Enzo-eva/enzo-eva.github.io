@@ -324,7 +324,7 @@ body.menu-open{overflow:hidden}
 .foot .flinks a{color:#9C9C9A;text-decoration:none;text-transform:uppercase;letter-spacing:.06em}
 .foot .flinks a:hover{color:#fff}
 
-.hero-txt h1.h1-tre{font-size:clamp(1.45rem,6.3vw,3.9rem);line-height:1.2;margin:0}
+.hero-txt h1.h1-tre{font-size:clamp(1.1rem,5.3vw,3.9rem);line-height:1.2;margin:0}
 .hero-txt h1.h1-tre span{display:block}
 .hero-bg{filter:grayscale(.35) brightness(.92)!important}
 .hero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(to top,rgba(40,40,39,.62) 0%,rgba(40,40,39,.32) 38%,rgba(40,40,39,0) 65%)}
