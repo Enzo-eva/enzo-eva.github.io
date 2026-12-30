@@ -476,7 +476,7 @@ section[id],article[id]{scroll-margin-top:150px}
 }
 
 /* pagina laser */
-.lv-sec{display:block}
+.sec.lv-sec{display:block!important}
 .lv-head{max-width:720px;margin:0 auto 40px;text-align:center;align-items:center}
 .lv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(250px,100%),1fr));gap:20px;max-width:1200px;margin:0 auto}
 .lv{background:var(--bianco);border-radius:var(--r);padding:28px 26px 30px;box-shadow:0 30px 60px -34px rgba(0,0,0,.25);display:flex;flex-direction:column;gap:10px}
@@ -589,3 +589,5 @@ label.tab{white-space:nowrap}
 .cform .file input{width:100%;max-width:100%;font-size:14px}
 .post-password-form{margin-left:clamp(10px,4vw,auto);margin-right:clamp(10px,4vw,auto)}
 .cform select{height:auto!important;min-height:54px;line-height:1.4!important;padding-top:14px!important;padding-bottom:14px!important}
+.sec.lv-sec,.sec.area-sec{display:block!important}
+.lv-head{text-align:center!important;align-items:center!important;margin-left:auto!important;margin-right:auto!important}
