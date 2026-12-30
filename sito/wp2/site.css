@@ -446,6 +446,48 @@ section[id],article[id]{scroll-margin-top:150px}
 
 }
 
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+/* pagina laser */
+.lv-sec{display:block}
+.lv-head{max-width:720px;margin:0 auto 40px;text-align:center;align-items:center}
+.lv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(250px,100%),1fr));gap:20px;max-width:1200px;margin:0 auto}
+.lv{background:var(--bianco);border-radius:var(--r);padding:28px 26px 30px;box-shadow:0 30px 60px -34px rgba(0,0,0,.25);display:flex;flex-direction:column;gap:10px}
+.lv-n{font-size:1.6rem;font-weight:100;color:var(--celeste);line-height:1}
+.lv h3{font-size:1rem;font-weight:400;letter-spacing:.06em}
+.lv p{margin:0;font-size:.95rem;line-height:1.55}
+.lz-band .band-in{align-items:center;text-align:center}
+.lz-chips{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:860px}
+.lz-chips li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:11px 18px;font-size:.84rem;letter-spacing:.08em;text-transform:uppercase}
+@media (max-width:860px){.sec#come-agisce,.sec#formazione-laser{grid-template-columns:minmax(0,1fr)}}
+
 /* ---- adattamento WordPress (tema Extendable, modello vuoto) ---- */
 .wp-site-blocks{padding:0!important}
 .wp-site-blocks>*,.wp-block-post-content,.wp-block-post-content>*,.entry-content>*{max-width:none!important;margin-left:0!important;margin-right:0!important}
