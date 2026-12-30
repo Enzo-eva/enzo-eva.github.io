@@ -496,3 +496,7 @@ label.burger{display:none;cursor:pointer}
 #tc:checked~#p-corpo{display:block}
 label.tab{display:inline-flex;align-items:center}
 #tv:checked~.tabs label[for=tv],#tc:checked~.tabs label[for=tc]{background:var(--celeste-l)}
+label.tab{white-space:nowrap}
+@media (max-width:440px){label.tab{font-size:.66rem!important;letter-spacing:.06em!important;padding:13px 14px!important}}
+.cform .file input{width:100%;max-width:100%;font-size:14px}
+.post-password-form{margin-left:clamp(10px,4vw,auto);margin-right:clamp(10px,4vw,auto)}
